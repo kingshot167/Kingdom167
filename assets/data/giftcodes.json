@@ -2,8 +2,13 @@
   "schema_version": 1,
   "source": "Kingshot.net",
   "source_url": "https://kingshot.net/gift-codes/",
-  "updated_at": "2026-12-06T00:49:29Z",
+  "updated_at": "2026-12-07T12:51:26Z",
   "codes": [
+    {
+      "code": "Bw8J2DVqe",
+      "expires_at": null,
+      "created_at": "2026-12-07T08:24:52.271Z"
+    },
     {
       "code": "HUGITOUT",
       "expires_at": "2026-12-08T00:00:00.000Z",
