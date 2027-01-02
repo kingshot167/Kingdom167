@@ -2,17 +2,12 @@
   "schema_version": 1,
   "source": "Kingshot.net",
   "source_url": "https://kingshot.net/gift-codes/",
-  "updated_at": "2027-01-01T00:05:06Z",
+  "updated_at": "2027-01-02T00:30:36Z",
   "codes": [
     {
       "code": "LUCKY27",
-      "expires_at": null,
+      "expires_at": "2027-01-04T00:00:00.000Z",
       "created_at": "2027-01-01T00:00:51.859Z"
-    },
-    {
-      "code": "EVENT104",
-      "expires_at": "2027-01-02T00:00:00.000Z",
-      "created_at": "2026-12-31T11:23:45.297Z"
     },
     {
       "code": "KS27TGS",
